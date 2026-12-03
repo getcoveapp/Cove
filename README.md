@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/getcoveapp/Cove/releases/latest/download/Cove.dmg"><b>⬇️ Download Cove</b></a>
   ·
-  <a href="https://getcovelovableapp.lovable.app">Website</a>
+  <a href="https://getcove.lovable.app">Website</a>
   ·
   <a href="https://github.com/getcoveapp/Cove/releases">All releases</a>
 </p>
@@ -88,6 +88,6 @@ You can also email **coveformac@gmail.com**.
 ---
 
 <p align="center">
-  Made by <b>Julian Rodriguez</b> <br>
+  Made by <b>Julian Rodriguez</b> (<a href="https://www.instagram.com/shotbyjuju">ShotByJuju</a>)<br>
   © 2026 Cove. All rights reserved.
 </p>
