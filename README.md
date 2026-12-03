@@ -88,6 +88,6 @@ You can also email **coveformac@gmail.com**.
 ---
 
 <p align="center">
-  Made by <b>Julian Rodriguez</b> (<a href="https://www.instagram.com/shotbyjuju">ShotByJuju</a>)<br>
+  Made by <b>Julian Rodriguez</b> <br>
   © 2026 Cove. All rights reserved.
 </p>
