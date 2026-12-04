@@ -39,6 +39,18 @@ Cove lives in your Mac's notch and opens when you need it. It's made for creator
 - Stay Awake for long exports and renders
 - Shot lists, color palettes, focus timer, clipboard history and golden-hour times
 
+**📲 Phone Portal.** Scan a QR code to send photos and videos between your phone and your Mac over Wi-Fi. Works with iPhone and Android, no app needed.
+
+**💽 Drives and backup check.** See how full your SSDs and cards are, eject them all at once, and get a reminder when an SD import isn't backed up yet.
+
+**🔒 Lock screen music.** See what's playing and skip songs without unlocking.
+
+**🎚️ Volume, brightness and screen recording.** Volume and brightness show in the island, and you can record your screen from it for TikToks and tutorials.
+
+**🌙 Quiet while editing.** Pop-ups wait while you're in Lightroom, Resolve, Premiere or Final Cut, then you get one recap.
+
+**📅 Next shoot.** Your next shoot from Calendar, with the weather and golden hour there.
+
 **🔔 Smart notifications.** Optional message alerts in the island, with on-device Apple Intelligence summaries on Macs that support it.
 
 **🔄 Automatic updates.** Cove checks for new versions and asks you to update from the island. Every update is signed and verified before it installs.
@@ -66,10 +78,13 @@ Cove only asks for what a feature needs. You can skip any of these.
 
 | Permission | Used for |
 |---|---|
-| Accessibility | Editing shortcuts that match the app and section you're in |
+| Accessibility | Editing shortcuts that match the app and section you're in, and volume/brightness in the island |
 | Automation | Music controls and lyrics |
 | Full Disk Access | Smart Notifications for Messages (optional) |
 | Notifications | Alerts and update reminders |
+| Calendars | Next shoot card (optional) |
+| Screen & System Audio Recording | Screen recording (optional) |
+| Local Network | Phone Portal (optional) |
 
 ## Updating
 
